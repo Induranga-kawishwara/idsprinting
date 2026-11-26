@@ -1,5 +1,10 @@
 {
   "dependencies": {
     "antd": "^5.24.0"
+  },
+  "scripts": {
+    "predev": "node scripts/security-guard.js",
+    "prebuild": "node scripts/security-guard.js",
+    "prestart": "node scripts/security-guard.js"
   }
 }
